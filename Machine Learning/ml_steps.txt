@@ -1,0 +1,36 @@
+ML Life Cycle / Work Flow
+
+data import
+data preprocessing
+     data wrangling nullduplicates
+     invalid
+     data type
+     symbols
+     numbers
+Feature engineering
+      selection
+      unwanted column dropping
+      transformation/ scaling
+      extraction/ derived features
+x y
+train test
+model import 
+fit
+evaluate
+feature engineering
+evaluate
+try different models
+evaluate
+data quality improve/ add more data
+evaluate
+hyper parameter tuning
+evaluate
+ml bottle neck/ no acc improve beyond this point
+
+#try dl/ neural network models
+
+model save
+
+model deployment/ application side
+model reload
+predictions
