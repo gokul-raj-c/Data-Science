@@ -1,0 +1,148 @@
+OpenCV Learning Roadmap
+
+
+Phase 1 — OpenCV Fundamentals
+1. Introduction to OpenCV
+- What is OpenCV?
+- Installation and environment setup
+- Importing OpenCV (cv2)
+- Reading images (imread)
+- Displaying images (imshow, Matplotlib)
+- Saving images (imwrite)
+- Understanding image dimensions and properties
+- Understanding pixels and image matrices
+2. Image Processing Basics
+- Image resizing
+- Image cropping
+- Image rotation
+- Image flipping
+- Grayscale conversion
+- RGB, BGR and HSV color spaces
+- Color space conversion
+- Splitting and merging color channels
+- Drawing shapes, lines and text
+- Region of Interest (ROI)
+
+Phase 2 — Image Enhancement and Filtering
+3. Image Enhancement
+- Brightness and contrast adjustment
+- Image normalization
+- Thresholding
+  - Binary thresholding
+  - Adaptive thresholding
+  - Otsu's thresholding
+- Histogram analysis
+- Histogram equalization
+- CLAHE (Contrast Limited Adaptive Histogram Equalization)
+4. Image Filtering
+- Image noise and noise removal
+- Convolution and kernels
+- Averaging filter
+- Gaussian blur
+- Median blur
+- Bilateral filtering
+- Sharpening filters
+- Morphological operations:
+  - Erosion
+  - Dilation
+  - Opening
+  - Closing
+  - Morphological gradient
+
+Phase 3 — Image Analysis
+5. Edge and Contour Detection
+- Image gradients
+- Sobel operator
+- Scharr operator
+- Laplacian operator
+- Canny edge detection
+- Contour detection (findContours)
+- Contour approximation
+- Bounding rectangles
+- Convex hull
+- Contour area and perimeter
+- Shape detection
+6. Image Transformations
+- Translation
+- Rotation
+- Scaling
+- Affine transformation
+- Perspective transformation
+- Image warping
+- Image pyramids
+- Image stitching basics
+
+Phase 4 — Feature Extraction and Matching
+7. Feature Detection and Description
+- Corner detection
+- Harris Corner Detector
+- Shi-Tomasi Corner Detector
+- SIFT
+- SURF (availability and licensing considerations)
+- ORB
+- Feature descriptors
+- Brute Force Matcher
+- FLANN Matcher
+- Feature matching and homography
+
+Phase 5 — Video and Motion Analysis
+8. Video Processing
+- Reading videos
+- Video capture using webcam
+- Frame extraction
+- Frame properties (FPS, width, height)
+- Saving videos
+- Video writing and codecs
+- Background subtraction
+- Motion detection
+- Optical flow
+- Object tracking
+  - MeanShift
+  - CamShift
+  - CSRT
+  - KCF
+Phase 6 — Object Detection
+
+9. Traditional Object Detection
+- Haar Cascade Classifiers
+- Face detection
+- Eye detection
+- HOG (Histogram of Oriented Gradients)
+- HOG + SVM
+- People detection
+- Template matching
+- Introduction to object tracking
+10. Deep Learning-Based Object Detection
+- Introduction to deep learning in OpenCV
+- OpenCV DNN module
+- Loading pretrained models
+- Model inference
+- Object detection using SSD
+- Object detection using YOLO
+- Non-Maximum Suppression (NMS)
+- Bounding boxes and confidence scores
+- Class prediction
+
+Phase 7 — Advanced Computer Vision
+11. Image Segmentation
+- Threshold-based segmentation
+- Contour-based segmentation
+- Watershed algorithm
+- GrabCut
+- Semantic segmentation basics
+- Instance segmentation basics
+12. Camera Calibration and 3D Vision
+- Camera models
+- Camera calibration
+- Intrinsic and extrinsic parameters
+- Distortion correction
+- Stereo vision
+- Depth estimation
+- 3D reconstruction basics
+13. Advanced Image Processing
+- Template matching
+- Image registration
+- Image stitching
+- Panorama creation
+- Document scanning
+- Perspective correction
