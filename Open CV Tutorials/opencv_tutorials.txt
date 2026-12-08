@@ -1,2 +1,2 @@
-(base) D:\Data Science>pip install opencv-contrib-python==4.10.0.* "numpy==1.23.5"
+(base) D:\Data Science>pip install opencv-contrib-python==4.10.0.84 "numpy==1.23.5"
 

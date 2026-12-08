@@ -1,0 +1,1280 @@
+Phase 1 – Python Programming Fundamentals
+Before learning ML algorithms, you should be comfortable with Python.
+1. Python Basics
+- Introduction to Python
+- Python installation and environment setup
+- Variables and data types
+- Type conversion
+- Input and output
+- Operators
+  - Arithmetic
+  - Comparison
+  - Logical
+  - Assignment
+  - Bitwise
+  - Membership
+  - Identity
+- Conditional statements
+  - if
+  - if-else
+  - elif
+  - Nested if
+- Loops
+  - for
+  - while
+  - Nested loops
+  - break, continue, pass
+2. Python Data Structures
+- Strings
+- Lists
+- Tuples
+- Sets
+- Dictionaries
+- Indexing and slicing
+- List comprehension
+- Dictionary comprehension
+- Set comprehension
+- Nested data structures
+3. Functions
+- Function definition and calling
+- Parameters and arguments
+- Positional and keyword arguments
+- Default arguments
+- *args and **kwargs
+- Return statement
+- Lambda functions
+- Recursion
+- Scope of variables
+- Built-in functions
+- Higher-order functions
+4. Advanced Python
+- Object-Oriented Programming
+  - Classes and objects
+  - Constructors
+  - Inheritance
+  - Polymorphism
+  - Encapsulation
+  - Abstraction
+- Exception handling
+- File handling
+- Modules and packages
+- Iterators and generators
+- Decorators
+- Map, filter and reduce
+- Regular expressions
+- Virtual environments
+- pip and package management
+5. Python for Development
+- Jupyter Notebook
+- Google Colab
+- VS Code
+- Git and GitHub
+- Python debugging
+- Code organization
+Phase 2 – Mathematics for Machine Learning
+Mathematics helps you understand how algorithms work internally.
+1. Linear Algebra
+- Scalars, vectors and matrices
+- Matrix dimensions
+- Matrix addition and subtraction
+- Matrix multiplication
+- Dot product
+- Transpose of a matrix
+- Identity matrix
+- Inverse of a matrix
+- Determinants
+- Rank of a matrix
+- Eigenvalues and eigenvectors
+- Vector spaces
+- Linear transformations
+- Singular Value Decomposition (SVD)
+2. Calculus
+- Functions and graphs
+- Limits
+- Continuity
+- Derivatives
+- Rules of differentiation
+- Partial derivatives
+- Chain rule
+- Gradients
+- Gradient descent
+- Local and global minima
+- Maxima and minima
+- Integration (basic understanding)
+- Multivariable calculus
+3. Probability
+- Introduction to probability
+- Sample space and events
+- Conditional probability
+- Independent and dependent events
+- Bayes' theorem
+- Random variables
+- Discrete and continuous distributions
+- Probability mass function (PMF)
+- Probability density function (PDF)
+- Cumulative distribution function (CDF)
+- Expected value
+- Variance
+- Standard deviation
+4. Statistics
+- Population and sample
+- Mean, median and mode
+- Range
+- Variance and standard deviation
+- Percentiles and quartiles
+- Interquartile range (IQR)
+- Skewness
+- Kurtosis
+- Covariance
+- Correlation
+- Pearson correlation
+- Spearman correlation
+- Sampling techniques
+- Central Limit Theorem
+- Sampling distribution
+- Confidence intervals
+- Hypothesis testing
+- Null and alternative hypotheses
+- P-value
+- Z-test
+- T-test
+- Chi-square test
+- ANOVA
+5. Optimization Mathematics
+- Objective functions
+- Cost and loss functions
+- Convex and non-convex functions
+- Gradient descent
+- Learning rate
+- Stochastic Gradient Descent
+- Mini-batch Gradient Descent
+- Local minima and saddle points
+Phase 3 – Data Analysis Libraries
+Learn the Python libraries used for data manipulation, analysis and visualization.
+1. NumPy
+- Introduction to NumPy
+- Creating arrays
+- Array dimensions
+- Array indexing and slicing
+- Array reshaping
+- Array operations
+- Broadcasting
+- Mathematical functions
+- Statistical functions
+- Random number generation
+- Linear algebra operations
+- Handling missing or invalid numerical values
+2. Pandas
+- Series and DataFrame
+- Reading CSV, Excel and JSON
+- DataFrame inspection
+- Selecting rows and columns
+- Filtering data
+- Sorting
+- Adding and removing columns
+- Renaming columns
+- Handling missing values
+- Duplicate handling
+- Data type conversion
+- String operations
+- Date and time operations
+- GroupBy
+- Aggregation
+- Merge
+- Join
+- Concatenation
+- Pivot tables
+- Crosstab
+- Apply, map and lambda
+- Exporting datasets
+3. Data Visualization
+Matplotlib
+- Figure and axes
+- Line plot
+- Bar plot
+- Scatter plot
+- Histogram
+- Pie chart
+- Box plot
+- Subplots
+- Labels, titles and legends
+Seaborn
+- Distribution plots
+- Histograms
+- KDE plots
+- Box plots
+- Violin plots
+- Count plots
+- Scatter plots
+- Pair plots
+- Heatmaps
+- Correlation matrix
+- Regression plots
+Plotly
+- Interactive visualizations
+- Interactive scatter plots
+- Bar charts
+- Histograms
+- Box plots
+- Dashboards
+Phase 4 – Data Collection and Preprocessing
+This phase teaches you how to prepare raw data for Machine Learning.
+1. Data Collection
+- Structured and unstructured data
+- CSV, Excel, JSON
+- Database data collection
+- SQL data extraction
+- APIs
+- Web scraping fundamentals
+- Data integration
+- Data ingestion
+2. Data Understanding
+- Features and target variables
+- Numerical and categorical variables
+- Continuous and discrete variables
+- Nominal and ordinal variables
+- Identifying data types
+- Understanding dataset dimensions
+- Data quality assessment
+3. Data Cleaning
+- Missing value detection
+- Missing value treatment
+  - Mean imputation
+  - Median imputation
+  - Mode imputation
+  - Constant imputation
+  - KNN imputation
+  - Iterative imputation
+- Duplicate detection and removal
+- Incorrect data types
+- Inconsistent values
+- Invalid records
+- Outlier detection
+- Outlier treatment
+- Noise handling
+4. Categorical Encoding
+- Label Encoding
+- Ordinal Encoding
+- One-Hot Encoding
+- Dummy Encoding
+- Binary Encoding
+- Frequency Encoding
+- Target Encoding
+- Handling unseen categories
+5. Feature Scaling
+- Why scaling is needed
+- Standardization
+- Normalization
+- Min-Max Scaling
+- Robust Scaling
+- MaxAbs Scaling
+- Log transformation
+- Power transformation
+  - Box-Cox
+  - Yeo-Johnson
+- Quantile transformation
+6. Dataset Splitting
+- Training dataset
+- Validation dataset
+- Testing dataset
+- Train-test split
+- Train-validation-test split
+- Random splitting
+- Stratified splitting
+- Time-based splitting
+- Data leakage prevention
+Phase 5 – Exploratory Data Analysis (EDA)
+EDA helps you understand the dataset before building a model.
+1. Univariate Analysis
+- Numerical feature analysis
+- Categorical feature analysis
+- Frequency distribution
+- Distribution analysis
+- Histograms
+- Box plots
+- Count plots
+- Descriptive statistics
+2. Bivariate Analysis
+- Numerical vs numerical
+- Numerical vs categorical
+- Categorical vs categorical
+- Correlation analysis
+- Scatter plots
+- Grouped comparisons
+- Cross-tabulation
+3. Multivariate Analysis
+- Pair plots
+- Correlation heatmaps
+- Multicollinearity
+- Interaction between variables
+- Group-wise analysis
+- Multidimensional visualization
+4. Statistical EDA
+- Distribution analysis
+- Normality testing
+- Outlier analysis
+- Hypothesis testing
+- Statistical significance
+- Correlation analysis
+- Variance analysis
+5. EDA Reporting
+- Business problem understanding
+- Key findings
+- Data quality report
+- Statistical summaries
+- Visual insights
+- Feature-target relationships
+- Conclusions and recommendations
+Phase 6 – Feature Engineering and Feature Selection
+Feature engineering improves the information available to ML models.
+1. Feature Engineering
+- Feature creation
+- Feature extraction
+- Feature transformation
+- Feature aggregation
+- Mathematical transformations
+- Log transformation
+- Polynomial features
+- Interaction features
+- Binning and discretization
+- Date and time feature extraction
+- Cyclical encoding
+- Domain-based feature engineering
+2. Feature Selection
+- Filter methods
+  - Variance Threshold
+  - Correlation-based selection
+  - Chi-square test
+  - ANOVA F-test
+  - Mutual Information
+- Wrapper methods
+  - Forward Selection
+  - Backward Elimination
+  - Recursive Feature Elimination (RFE)
+  - RFECV
+- Embedded methods
+  - Lasso
+  - Ridge
+  - Decision Tree feature importance
+  - Random Forest feature importance
+3. Dimensionality Reduction
+- Curse of dimensionality
+- Principal Component Analysis (PCA)
+- Explained variance
+- Cumulative explained variance
+- Singular Value Decomposition (SVD)
+- Linear Discriminant Analysis (LDA)
+- t-SNE
+- UMAP
+4. Multicollinearity
+- What is multicollinearity?
+- Correlation matrix
+- Variance Inflation Factor (VIF)
+- Detecting multicollinearity
+- Removing redundant features
+- Handling multicollinearity
+Phase 7 – Machine Learning Fundamentals
+Before studying individual algorithms, understand the complete ML workflow.
+1. Introduction to Machine Learning
+- What is Machine Learning?
+- Traditional programming vs Machine Learning
+- AI vs ML vs Deep Learning
+- Applications of ML
+- Types of Machine Learning
+  - Supervised Learning
+  - Unsupervised Learning
+  - Semi-Supervised Learning
+  - Reinforcement Learning
+2. Core ML Concepts
+- Dataset
+- Features and labels
+- Independent and dependent variables
+- Model training
+- Model prediction
+- Model inference
+- Model fitting
+- Model evaluation
+- Generalization
+- Training error and testing error
+3. Learning Problems
+- Regression
+- Classification
+- Clustering
+- Dimensionality reduction
+- Anomaly detection
+- Recommendation systems
+4. Model Learning Concepts
+- Hypothesis
+- Model complexity
+- Loss functions
+- Cost functions
+- Optimization
+- Empirical risk minimization
+- Bias
+- Variance
+- Bias-variance tradeoff
+- Underfitting
+- Overfitting
+- Regularization
+- Generalization error
+Phase 8 – Supervised Learning: Regression
+Regression predicts continuous numerical values.
+Your current learning focus
+1. Introduction to Regression
+- What is regression?
+- Regression vs classification
+- Types of regression
+- Regression assumptions
+- Independent and dependent variables
+- Regression equation
+- Cost function
+- Residuals
+- Error analysis
+2. Simple Linear Regression
+- Concept of linear regression
+- Mathematical equation
+- Slope and intercept
+- Best-fit line
+- Ordinary Least Squares (OLS)
+- Residual calculation
+- Cost function (MSE)
+- Gradient descent
+- Assumptions of linear regression
+- Model implementation using Scikit-learn
+- Model evaluation
+3. Multiple Linear Regression
+- Multiple independent variables
+- Mathematical equation
+- Coefficients interpretation
+- Intercept interpretation
+- OLS estimation
+- Assumptions
+- Multicollinearity
+- Residual analysis
+- Model implementation
+4. Polynomial Regression
+- Nonlinear relationships
+- Polynomial features
+- Degree selection
+- Polynomial feature generation
+- Overfitting with high-degree polynomials
+- Model implementation
+5. Regularized Regression
+Ridge Regression
+- L2 regularization
+- Alpha parameter
+- Coefficient shrinkage
+Lasso Regression
+- L1 regularization
+- Feature selection
+- Sparse coefficients
+Elastic Net Regression
+- Combination of L1 and L2
+- Alpha
+- L1 ratio
+6. Other Regression Algorithms
+- Decision Tree Regression
+- Random Forest Regression
+- K-Nearest Neighbors Regression
+- Support Vector Regression (SVR)
+- Gradient Boosting Regression
+- AdaBoost Regression
+- XGBoost Regression
+- LightGBM Regression
+- CatBoost Regression
+7. Regression Evaluation Metrics
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+- Adjusted R²
+- Mean Absolute Percentage Error (MAPE)
+- Median Absolute Error
+- Explained Variance Score
+- Residual analysis
+Phase 9 – Supervised Learning: Classification
+Classification predicts categories or class labels.
+1. Introduction to Classification
+- Binary classification
+- Multiclass classification
+- Multilabel classification
+- Decision boundaries
+- Class probabilities
+- Classification thresholds
+2. Logistic Regression
+- Introduction to logistic regression
+- Sigmoid function
+- Logit function
+- Odds and log-odds
+- Binary cross-entropy
+- Maximum likelihood estimation
+- Decision threshold
+- Multiclass logistic regression
+- Regularization
+3. K-Nearest Neighbors (KNN)
+- KNN concept
+- Distance metrics
+  - Euclidean distance
+  - Manhattan distance
+  - Minkowski distance
+- Choosing K
+- Voting mechanism
+- Weighted KNN
+- Feature scaling
+- Advantages and limitations
+4. Naive Bayes
+- Bayes' theorem
+- Conditional probability
+- Naive Bayes assumption
+- Gaussian Naive Bayes
+- Multinomial Naive Bayes
+- Bernoulli Naive Bayes
+- Laplace smoothing
+5. Decision Tree Classification
+- Tree structure
+- Root and leaf nodes
+- Splitting criteria
+- Entropy
+- Information Gain
+- Gini Impurity
+- Information Gain Ratio
+- Tree pruning
+- Pre-pruning
+- Post-pruning
+6. Support Vector Machine (SVM)
+- Hyperplane
+- Support vectors
+- Margin
+- Maximum margin classifier
+- Hard margin
+- Soft margin
+- Kernel trick
+- Linear kernel
+- Polynomial kernel
+- RBF kernel
+- C parameter
+- Gamma parameter
+7. Other Classification Algorithms
+- Random Forest Classifier
+- Gradient Boosting Classifier
+- AdaBoost Classifier
+- XGBoost Classifier
+- LightGBM Classifier
+- CatBoost Classifier
+8. Classification Evaluation Metrics
+- Confusion Matrix
+- True Positive
+- True Negative
+- False Positive
+- False Negative
+- Accuracy
+- Precision
+- Recall
+- Specificity
+- F1 Score
+- Macro Average
+- Micro Average
+- Weighted Average
+- ROC Curve
+- AUC
+- Precision-Recall Curve
+- Log Loss
+- Matthews Correlation Coefficient (MCC)
+- Cohen's Kappa
+Phase 10 – Unsupervised Learning
+Unsupervised Learning discovers patterns and structures in unlabeled data.
+1. Introduction
+- Labeled vs unlabeled data
+- Clustering
+- Dimensionality reduction
+- Association rule learning
+- Anomaly detection
+2. Clustering Algorithms
+K-Means Clustering
+- Centroids
+- Distance calculation
+- Cluster assignment
+- Centroid update
+- Inertia
+- Within-Cluster Sum of Squares (WCSS)
+- Elbow Method
+- Choosing K
+- Initialization
+- K-Means++
+Hierarchical Clustering
+- Agglomerative clustering
+- Divisive clustering
+- Linkage methods
+  - Single
+  - Complete
+  - Average
+  - Ward
+- Dendrogram
+- Distance matrix
+DBSCAN
+- Density-based clustering
+- Epsilon
+- Min Samples
+- Core points
+- Border points
+- Noise points
+Other Clustering Algorithms
+- Mean Shift
+- Gaussian Mixture Models (GMM)
+- Spectral Clustering
+- BIRCH
+- OPTICS
+- HDBSCAN
+3. Clustering Evaluation
+- Silhouette Score
+- Davies-Bouldin Index
+- Calinski-Harabasz Index
+- Inertia
+- Adjusted Rand Index (when ground truth labels exist)
+- Normalized Mutual Information (when ground truth labels exist)
+4. Association Rule Learning
+- Market Basket Analysis
+- Apriori Algorithm
+- Frequent Itemsets
+- Support
+- Confidence
+- Lift
+- FP-Growth Algorithm
+5. Anomaly Detection
+- Statistical outlier detection
+- Isolation Forest
+- Local Outlier Factor (LOF)
+- One-Class SVM
+- DBSCAN-based anomaly detection
+Phase 11 – Model Evaluation and Validation
+This phase is extremely important because building a model is not enough; you must know how to evaluate its reliability.
+1. Train-Test Split
+- Holdout validation
+- Training data
+- Validation data
+- Testing data
+- Random state
+- Stratified splitting
+2. Cross-Validation
+- K-Fold Cross-Validation
+- Stratified K-Fold
+- Leave-One-Out Cross-Validation
+- Leave-P-Out Cross-Validation
+- Repeated K-Fold
+- Repeated Stratified K-Fold
+- Group K-Fold
+- Stratified Group K-Fold
+- Time Series Split
+- Nested Cross-Validation
+3. Model Validation Concepts
+- Training score vs validation score
+- Cross-validation mean
+- Standard deviation
+- Learning curves
+- Validation curves
+- Generalization performance
+- Data leakage
+- Pipeline validation
+4. Error Analysis
+- Residual analysis
+- Prediction error
+- Error distribution
+- Training vs testing performance
+- Model stability
+- Error by data segment
+Phase 12 – Hyperparameter Tuning and Optimization
+1. Parameters vs Hyperparameters
+- Model parameters
+- Hyperparameters
+- Default hyperparameters
+- Hyperparameter search space
+- Hyperparameter optimization
+2. Hyperparameter Tuning Techniques
+- Manual Search
+- Grid Search
+- GridSearchCV
+- Random Search
+- RandomizedSearchCV
+- Bayesian Optimization
+- Sequential Model-Based Optimization
+- Optuna
+- Hyperopt
+- Successive Halving
+- HalvingGridSearchCV
+- HalvingRandomSearchCV
+3. Optimization Techniques
+- Batch Gradient Descent
+- Stochastic Gradient Descent
+- Mini-Batch Gradient Descent
+- Momentum
+- Nesterov Momentum
+- AdaGrad
+- RMSprop
+- Adam
+- Learning rate scheduling
+- Early stopping
+4. Model Optimization
+- Feature selection
+- Feature scaling
+- Regularization
+- Model complexity control
+- Pruning
+- Threshold tuning
+- Probability calibration
+- Computational optimization
+Phase 13 – Ensemble Learning
+Ensemble Learning combines multiple models to improve predictive performance.
+1. Ensemble Fundamentals
+- What is ensemble learning?
+- Homogeneous ensembles
+- Heterogeneous ensembles
+- Weak learners
+- Strong learners
+- Model diversity
+2. Bagging
+- Bootstrap sampling
+- Aggregation
+- Bagging Regressor
+- Bagging Classifier
+- Random Forest
+- Extra Trees
+3. Boosting
+- Sequential learning
+- Error correction
+- AdaBoost
+- Gradient Boosting
+- XGBoost
+- LightGBM
+- CatBoost
+4. Stacking and Voting
+- Voting Classifier
+- Voting Regressor
+- Hard Voting
+- Soft Voting
+- Stacking Classifier
+- Stacking Regressor
+- Meta learners
+- Blending
+5. Ensemble Optimization
+- Model diversity
+- Base learner selection
+- Overfitting in ensembles
+- Computational cost
+- Ensemble evaluation
+Phase 14 – Advanced Machine Learning
+After understanding the standard algorithms, learn more specialized techniques.
+1. Probabilistic Machine Learning
+- Probability distributions in ML
+- Maximum Likelihood Estimation (MLE)
+- Maximum A Posteriori (MAP)
+- Bayesian inference
+- Bayesian regression
+- Bayesian classification
+- Gaussian Processes
+- Uncertainty estimation
+- Predictive distributions
+2. Advanced Regression
+- Quantile Regression
+- Robust Regression
+- Huber Regression
+- RANSAC Regression
+- Theil-Sen Regression
+- Generalized Linear Models (GLM)
+- Poisson Regression
+- Gamma Regression
+- Tweedie Regression
+- Negative Binomial Regression
+3. Advanced Classification
+- Multiclass classification strategies
+- One-vs-Rest
+- One-vs-One
+- Probability calibration
+- Platt Scaling
+- Isotonic Regression
+- Cost-sensitive classification
+- Threshold optimization
+4. Semi-Supervised Learning
+- Self-training
+- Pseudo-labeling
+- Label propagation
+- Label spreading
+- Consistency regularization
+5. Self-Supervised Learning
+- Contrastive learning
+- Predictive learning
+- Representation learning
+- Pretext tasks
+- Embeddings
+6. Reinforcement Learning Fundamentals
+- Agent
+- Environment
+- State
+- Action
+- Reward
+- Policy
+- Value function
+- Q-function
+- Markov Decision Process
+- Bellman equation
+- Exploration vs exploitation
+7. Reinforcement Learning Algorithms
+- Multi-Armed Bandits
+- Q-Learning
+- SARSA
+- Deep Q-Network (DQN)
+- Policy Gradient
+- Actor-Critic
+- Proximal Policy Optimization (PPO)
+Phase 15 – Imbalanced Data and Model Interpretability
+1. Imbalanced Dataset Handling
+- Understanding class imbalance
+- Majority and minority classes
+- Random Oversampling
+- Random Undersampling
+- SMOTE
+- Borderline-SMOTE
+- ADASYN
+- SMOTE-Tomek
+- SMOTE-ENN
+- Class weights
+- Cost-sensitive learning
+- Threshold adjustment
+2. Model Interpretability
+- Interpretable vs black-box models
+- Global interpretability
+- Local interpretability
+- Feature importance
+- Permutation Importance
+- Partial Dependence Plots (PDP)
+- Individual Conditional Expectation (ICE)
+- SHAP
+- LIME
+- SHAP summary plots
+- SHAP dependence plots
+- Explainable AI (XAI)
+3. Fairness and Responsible ML
+- Algorithmic bias
+- Data bias
+- Selection bias
+- Fairness metrics
+- Model transparency
+- Privacy considerations
+- Responsible AI
+- Ethical ML deployment
+Phase 16 – Specialized Machine Learning
+These topics help you apply ML to specific industry problems.
+1. Time Series Machine Learning
+- Time series fundamentals
+- Trend
+- Seasonality
+- Cyclic patterns
+- Stationarity
+- White noise
+- Autocorrelation (ACF)
+- Partial Autocorrelation (PACF)
+- Lag features
+- Rolling statistics
+- Time series decomposition
+- Differencing
+- AR
+- MA
+- ARMA
+- ARIMA
+- SARIMA
+- SARIMAX
+- Exponential Smoothing
+- Holt-Winters
+- Prophet
+- Time series regression
+- Time series cross-validation
+- Forecast evaluation
+  - MAE
+  - RMSE
+  - MAPE
+  - sMAPE
+  - MASE
+2. Recommendation Systems
+- Content-based filtering
+- Collaborative filtering
+- User-item interaction matrix
+- User-based filtering
+- Item-based filtering
+- Matrix factorization
+- Singular Value Decomposition
+- Alternating Least Squares
+- Hybrid recommendation
+- Ranking metrics
+  - Precision@K
+  - Recall@K
+  - MAP@K
+  - NDCG@K
+3. Natural Language Processing (NLP)
+- Text preprocessing
+- Tokenization
+- Stopword removal
+- Stemming
+- Lemmatization
+- POS tagging
+- Named Entity Recognition
+- Bag of Words
+- N-grams
+- CountVectorizer
+- TF-IDF
+- Word embeddings
+- Word2Vec
+- GloVe
+- FastText
+- Text classification
+- Sentiment analysis
+- Topic modeling
+- Latent Dirichlet Allocation (LDA)
+- Text similarity
+- Semantic search
+- Transformer fundamentals
+4. Computer Vision with ML
+- Image representation
+- Image preprocessing
+- Feature extraction
+- Image classification
+- Traditional image features
+- HOG
+- SIFT
+- SURF
+- Image segmentation
+- Object detection
+- Image embeddings
+- Transfer learning
+5. Graph Machine Learning
+- Graphs and networks
+- Nodes and edges
+- Graph representations
+- Node classification
+- Link prediction
+- Graph embeddings
+- Graph Neural Networks (GNN)
+- Graph Convolutional Networks (GCN)
+Phase 17 – Deep Learning
+Deep Learning is a major specialization built on neural networks.
+1. Neural Network Fundamentals
+- Biological vs artificial neurons
+- Perceptron
+- Artificial Neural Networks (ANN)
+- Input layer
+- Hidden layer
+- Output layer
+- Weights and biases
+- Forward propagation
+- Backpropagation
+- Loss functions
+- Activation functions
+  - Sigmoid
+  - Tanh
+  - ReLU
+  - Leaky ReLU
+  - Softmax
+- Weight initialization
+2. Neural Network Training
+- Gradient descent
+- Backpropagation mathematics
+- Learning rate
+- Epochs
+- Batch size
+- Optimizers
+- SGD
+- Adam
+- RMSprop
+- Momentum
+- Batch normalization
+- Dropout
+- Early stopping
+- Learning rate scheduling
+- Regularization
+3. Deep Learning Frameworks
+- TensorFlow
+- Keras
+- PyTorch
+- Tensors
+- GPU acceleration
+- Model architecture
+- Model training
+- Model saving and loading
+4. Convolutional Neural Networks (CNN)
+- Image tensors
+- Convolution
+- Filters and kernels
+- Feature maps
+- Padding
+- Stride
+- Pooling
+- Max pooling
+- Average pooling
+- Flattening
+- Fully connected layers
+- CNN architectures
+- LeNet
+- AlexNet
+- VGG
+- GoogLeNet
+- ResNet
+- EfficientNet
+5. Sequence Models
+- Recurrent Neural Networks (RNN)
+- Hidden states
+- Vanishing gradients
+- Exploding gradients
+- LSTM
+- GRU
+- Bidirectional RNN
+- Sequence-to-sequence models
+- Attention mechanism
+6. Advanced Deep Learning
+- Autoencoders
+- Variational Autoencoders (VAE)
+- Generative Adversarial Networks (GAN)
+- Transformers
+- Encoder-decoder architecture
+- Self-attention
+- Multi-head attention
+- Positional encoding
+- BERT
+- GPT architecture
+- Vision Transformers (ViT)
+7. Transfer Learning
+- Pretrained models
+- Feature extraction
+- Fine-tuning
+- Freezing layers
+- Unfreezing layers
+- Domain adaptation
+8. Object Detection and Segmentation
+- Bounding boxes
+- IoU
+- Non-Maximum Suppression
+- Precision and Recall for detection
+- mAP
+- R-CNN
+- Fast R-CNN
+- Faster R-CNN
+- SSD
+- YOLO
+- YOLOv8
+- Semantic segmentation
+- Instance segmentation
+- U-Net
+- Mask R-CNN
+Phase 18 – End-to-End Machine Learning Projects
+This phase is where you combine everything you have learned.
+1. Beginner Projects
+- Student Performance Prediction
+- Diabetes Prediction
+- Iris Flower Classification
+- Loan Approval Prediction
+- Customer Churn Prediction
+- Spam Email Classification
+2. Intermediate Projects
+- Electricity Consumption Prediction
+- House Rent Prediction
+- Employee Attrition Prediction
+- Credit Risk Prediction
+- Customer Segmentation
+- Fraud Detection
+- Sales Forecasting
+- Recommendation System
+3. Advanced Projects
+- Real-Time Fraud Detection
+- Demand Forecasting
+- Predictive Maintenance
+- Customer Lifetime Value Prediction
+- Dynamic Pricing Prediction
+- NLP-Based Sentiment Analysis
+- Image Classification
+- Vehicle Damage Detection
+- Anomaly Detection System
+4. Standard Project Workflow
+Every project should follow this structure:
+1. Problem Definition
+
+2. Data Collection
+
+3. Data Understanding
+
+4. Data Cleaning
+
+5. Exploratory Data Analysis
+
+6. Feature Engineering
+
+7. Feature Selection
+
+8. Train-Test Split
+
+9. Baseline Model
+
+10. Model Evaluation
+
+11. Cross-Validation
+
+12. Hyperparameter Tuning
+
+13. Model Comparison
+
+14. Final Test Evaluation
+
+15. Model Saving
+
+16. Deployment
+
+17. Monitoring
+
+
+Phase 19 – Machine Learning Deployment
+Learn how to make your trained models available to users.
+1. Model Serialization
+- Pickle
+- Joblib
+- Saving trained models
+- Loading trained models
+- Model version compatibility
+- Saving preprocessing pipelines
+2. API Development
+- REST APIs
+- HTTP methods
+- JSON
+- FastAPI
+- Flask
+- API endpoints
+- Request validation
+- Response handling
+- Error handling
+- API documentation
+- Swagger / OpenAPI
+3. Model Deployment
+- Streamlit
+- Flask web applications
+- FastAPI applications
+- Docker
+- Cloud deployment
+- AWS
+- Azure
+- Google Cloud Platform
+- Model serving
+- Batch inference
+- Real-time inference
+4. Deployment Concepts
+- Model latency
+- Throughput
+- Scalability
+- Model versioning
+- Inference optimization
+- CPU vs GPU inference
+- Authentication
+- API security
+Phase 20 – MLOps and Production Machine Learning
+MLOps combines Machine Learning, software engineering and operations.
+1. MLOps Fundamentals
+- ML lifecycle
+- Experiment tracking
+- Reproducibility
+- Model versioning
+- Data versioning
+- Model registry
+- Pipeline automation
+2. Tools and Technologies
+- MLflow
+- DVC
+- Weights & Biases
+- Git
+- GitHub
+- Docker
+- Kubernetes
+- Apache Airflow
+- GitHub Actions
+- CI/CD
+3. ML Pipelines
+- Data ingestion pipelines
+- Data validation
+- Data preprocessing pipelines
+- Feature pipelines
+- Model training pipelines
+- Model evaluation pipelines
+- Model deployment pipelines
+- Pipeline orchestration
+4. Production Monitoring
+- Data drift
+- Concept drift
+- Prediction drift
+- Model performance monitoring
+- Data quality monitoring
+- Model degradation
+- Logging
+- Alerting
+- Retraining strategies
+- Continuous training
+5. Production Reliability
+- Model rollback
+- A/B testing
+- Canary deployment
+- Shadow deployment
+- Blue-green deployment
+- Model governance
+- Auditability
+- Reproducible experiments
+Phase 21 – Advanced Research and Modern ML
+These are advanced topics that you can explore after mastering the previous phases.
+- Foundation Models
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Vector databases
+- Embedding models
+- Fine-tuning LLMs
+- Parameter-Efficient Fine-Tuning (PEFT)
+- LoRA and QLoRA
+- Quantization
+- Knowledge distillation
+- Model compression
+- Federated Learning
+- Differential Privacy
+- Continual Learning
+- Online Learning
+- Meta Learning
+- Few-Shot Learning
+- Zero-Shot Learning
+- Domain Adaptation
+- Causal Machine Learning
+- Causal Inference
+- Graph Neural Networks
+- Generative AI
+- Multimodal Machine Learning
+- Distributed Machine Learning
+- AutoML
+- Neural Architecture Search
+Phase 22 – Essential Libraries and Tools
+Learn these tools alongside the relevant phases rather than postponing all tools until the end.
+Category	Libraries / Tools
+Programming	Python
+Numerical computing	NumPy
+Data analysis	Pandas
+Visualization	Matplotlib, Seaborn, Plotly
+Statistics	SciPy, Statsmodels
+Machine Learning	Scikit-learn
+Gradient boosting	XGBoost, LightGBM, CatBoost
+Imbalanced learning	Imbalanced-learn
+Explainable AI	SHAP, LIME
+Optimization	Optuna, Hyperopt
+Deep Learning	TensorFlow, Keras, PyTorch
+NLP	NLTK, spaCy, Transformers
+Computer Vision	OpenCV, Ultralytics
+Deployment	Flask, FastAPI, Streamlit
+Experiment tracking	MLflow, Weights & Biases
+Version control	Git, GitHub
+Containerization	Docker
+Orchestration	Apache Airflow
+Cloud	AWS, Azure, GCP
+
+
+Recommended learning order and checkpoints
+Here is how I recommend dividing your learning journey.
+Level	Phases	Main outcome
+Foundation	1–3	Python, mathematics, data analysis
+Data preparation	4–6	Cleaning, EDA, feature engineering
+Core ML	7–
