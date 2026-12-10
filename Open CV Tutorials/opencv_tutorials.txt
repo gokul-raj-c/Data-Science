@@ -1,2 +1,13 @@
 (base) D:\Data Science>pip install opencv-contrib-python==4.10.0.84 "numpy==1.23.5"
 
+conda create -n mediapipe python==3.10.9
+conda activate mediapipe 
+conda install -c conda-forge openssl
+conda install -c conda-forge openssl ca-certificates certifi -y
+conda install --force-reinstall openssl -y
+conda install --force-reinstall ca-certificates certifi -y
+python -c "import ssl; print(ssl.OPENSSL_VERSION)"
+python -m pip install --upgrade pip 
+conda install --force-reinstall certifi -y
+python -m pip install --upgrade certifi
+pip install -r opencv_requirements.txt
