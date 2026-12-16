@@ -1,0 +1,156 @@
+
+# ==========================================
+# 1. IMPORT LIBRARIES
+# ==========================================
+
+import numpy as np
+import pandas as pd
+import tensorflow as tf
+
+from tensorflow import keras
+from tensorflow.keras.layers import Dense, Input
+
+from sklearn.datasets import load_breast_cancer
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.metrics import (
+    accuracy_score,
+    confusion_matrix,
+    classification_report
+)
+
+
+# ==========================================
+# 2. LOAD DATASET
+# ==========================================
+
+data = load_breast_cancer()
+
+X = data.data
+y = data.target
+
+print("Features shape:", X.shape)
+print("Target shape:", y.shape)
+
+
+# ==========================================
+# 3. TRAIN TEST SPLIT
+# ==========================================
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42,
+    stratify=y
+)
+
+print("Training data:", X_train.shape)
+print("Testing data:", X_test.shape)
+
+
+# ==========================================
+# 4. FEATURE SCALING
+# ==========================================
+
+scaler = StandardScaler()
+
+X_train = scaler.fit_transform(X_train)
+X_test = scaler.transform(X_test)
+
+
+# ==========================================
+# 5. BUILD ANN MODEL
+# ==========================================
+
+model = keras.Sequential([
+    Input(shape=(X_train.shape[1],)),
+
+    Dense(32, activation="relu"),
+
+    Dense(16, activation="relu"),
+
+    Dense(1, activation="sigmoid")
+])
+
+
+# ==========================================
+# 6. COMPILE MODEL
+# ==========================================
+
+model.compile(
+    optimizer="adam",
+    loss="binary_crossentropy",
+    metrics=["accuracy"]
+)
+
+
+# ==========================================
+# 7. MODEL SUMMARY
+# ==========================================
+
+model.summary()
+
+
+# ==========================================
+# 8. TRAIN MODEL
+# ==========================================
+
+history = model.fit(
+    X_train,
+    y_train,
+    epochs=50,
+    batch_size=32,
+    validation_split=0.2,
+    verbose=1
+)
+
+
+# ==========================================
+# 9. EVALUATE MODEL
+# ==========================================
+
+loss, accuracy = model.evaluate(X_test, y_test)
+
+print("Test Loss:", loss)
+print("Test Accuracy:", accuracy)
+
+
+# ==========================================
+# 10. PREDICTION
+# ==========================================
+
+y_pred_prob = model.predict(X_test)
+
+y_pred = (y_pred_prob >= 0.5).astype(int).ravel()
+
+
+# ==========================================
+# 11. EVALUATION METRICS
+# ==========================================
+
+print("Accuracy:", accuracy_score(y_test, y_pred))
+
+print("\nConfusion Matrix:")
+print(confusion_matrix(y_test, y_pred))
+
+print("\nClassification Report:")
+print(classification_report(
+    y_test,
+    y_pred,
+    target_names=data.target_names
+))
+
+
+# ==========================================
+# 12. PREDICT A NEW SAMPLE
+# ==========================================
+
+sample = X_test[0].reshape(1, -1)
+
+prediction = model.predict(sample)
+
+predicted_class = int(prediction[0][0] >= 0.5)
+
+print("Predicted Probability:", prediction[0][0])
+print("Predicted Class:", data.target_names[predicted_class])
