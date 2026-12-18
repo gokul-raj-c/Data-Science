@@ -1,0 +1,8 @@
+Algorithm	R²
+Linear Regression	-0.821
+Polynomial Regression	0.65
+Decision Tree	0.72
+Random Forest	0.86
+SVR	0.74
+KNN	0.78
+XGBoost	0.89
